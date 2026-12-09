@@ -593,6 +593,10 @@
     - id: e21r00
       json: E21_REMNANT_ORIGINAL_SEASON_DATA_CACHE.JSON
       date: 1770818400
+    - id: e21r01
+      json: E21_REMNANT_REDUX_1_SEASON_DATA_CACHE.JSON
+      date: 1796824800
+      redux: 1
 - id: e022
   name: '22: Swarm'
   description: The one with the Swarm
