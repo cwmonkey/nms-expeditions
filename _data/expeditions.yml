@@ -620,6 +620,9 @@
     - id: e23r00
       json: E23_OUR_JOURNEY_CONTINUES_ORIGINAL_SEASON_DATA_CACHE.JSON
       date: 1789563600
-  notice: >
-    * Mostly tested.
-  guide: "/guides/2026/09/16/expedition-23"
+      notice: >
+        * [Guide for Original expedition](https://cwmonkey.github.io/nms-expeditions/guides/2026/09/16/expedition-23)
+    - id: e23r01
+      json: E23_OUR_JOURNEY_CONTINUES_REDUX_1_SEASON_DATA_CACHE.JSON
+      date: 1798034400
+      redux: 1
